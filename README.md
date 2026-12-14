@@ -7,8 +7,7 @@
 - 🎯 Sempre buscando aprender coisas novas.
 
 ### 💻 Tecnologias
-- https://skillicons.dev/icons?i=js
-
+- ![My Skills](https://skillicons.dev/icons?i=js)
 
 ### 📂 Projetos
 Confira meus repositórios para acompanhar minha evolução!
