@@ -1,9 +1,18 @@
-# Kaynan 👋
+# Olá! Eu sou Kaynan 👋
 
-Estudando programação e desenvolvendo meus próprios projetos.
+### 🚀 Sobre mim
+- 📚 Aprendendo JavaScript.
+- 🧠 Estudando lógica de programação.
+- 🛠️ Desenvolvendo meus primeiros projetos.
+- 🎯 Sempre buscando aprender coisas novas.
 
-## Tecnologias que estou estudando
+### 💻 Tecnologias
+- https://skillicons.dev/icons?i=js)
 
-![My Skills](https://skillicons.dev/icons?i=js,ts)
 
-Por aqui posto meus projetos e testes enquanto aprendo.
+### 📂 Projetos
+Confira meus repositórios para acompanhar minha evolução!
+
+---
+
+⭐ Obrigado por visitar meu perfil!
