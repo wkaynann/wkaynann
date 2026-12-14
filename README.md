@@ -1,16 +1,9 @@
-# Olá! Eu sou o Kaynann
+# Kaynan 👋
 
-## Sobre mim
-- Estou aprendendo JavaScript e TypeScript
-- Sou iniciante em programação.
-- Quero criar meus próprios projetos.
+Estudando programação e desenvolvendo meus próprios projetos.
 
 ## Tecnologias que estou estudando
 
 ![My Skills](https://skillicons.dev/icons?i=js,ts)
 
-## Objetivos
-- Aprender JavaScript
-- Criar sites com HTML e CSS
-- Aprender React
-- Desenvolver projetos próprios
+Por aqui posto meus projetos e testes enquanto aprendo.
