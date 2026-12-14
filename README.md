@@ -7,7 +7,7 @@
 - 🎯 Sempre buscando aprender coisas novas.
 
 ### 💻 Tecnologias
-- https://skillicons.dev/icons?i=js)
+- https://skillicons.dev/icons?i=js
 
 
 ### 📂 Projetos
