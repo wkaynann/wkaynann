@@ -4,7 +4,7 @@
 - Estou aprendendo JavaScript e TypeScript
 - Sou iniciante em programação.
 - Quero criar meus próprios projetos.
-- 
+
 ## Tecnologias que estou estudando
 
 ![My Skills](https://skillicons.dev/icons?i=js,ts)
